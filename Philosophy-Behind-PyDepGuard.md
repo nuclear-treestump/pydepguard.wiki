@@ -41,5 +41,5 @@ flowchart TD
     S --> T("Process log from run")
     end
     T --> U("Exit")
-
+    style S fill:#FFCDD2
 ```

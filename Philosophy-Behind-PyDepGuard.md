@@ -6,6 +6,8 @@ This is the PyDepGuard Secure Boot Process
 
 To my knowledge, this is the first of its kind.
 
+The red colored block is when user code is finally executed.
+
 ```mermaid
 flowchart TD
     subgraph init

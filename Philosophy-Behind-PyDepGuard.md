@@ -41,6 +41,7 @@ flowchart TD
     S --> T("Process log from run")
     end
     T --> U("Exit")
+     S:::Rose
     classDef Rose stroke-width:1px, stroke-dasharray:none, stroke:#FF5978, fill:#FFDFE5, color:#8E2236
 
 ```
